@@ -1,0 +1,69 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and editor files
+.idea/
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary output
+logs/
+*.log
+tmp/
+temp/
+
+# Dependency and build output
+node_modules/
+dist/
+build/
+coverage/
+.next/
+.nuxt/
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Java and JVM output
+target/
+out/
+*.class
+
+# Local databases and container artifacts
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+*.ldf
+*.bak
+docker-data/
+.docker/
+
+# Large data and model artifacts
+data/
+models/
+backups/
+samples/
+*.onnx
+*.pt
+*.pth
+*.bin
+*.ckpt
+
+# Archive packages
+*.7z
+*.zip
+*.tar
+*.gz
+*.rar
